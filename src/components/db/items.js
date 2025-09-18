@@ -1,0 +1,40 @@
+const items = [
+    {
+        "name":"mobile",
+        "price":10000
+    },
+    {
+        "name":"laptop",
+        "price":20000
+    },
+    {
+        "name":"watch",
+        "price":5000
+    },
+    {
+        "name":"tv",
+        "price":15000
+    },
+    {
+        "name":"tablet",
+        "price":8000
+    },
+    {
+        "name":"headphones",
+        "price":3000
+    },
+    {
+        "name":"camera",
+        "price":5000
+    },
+    {
+        "name":"earphones",
+        "price":2000
+    },
+    {
+        "name":"mouse",
+        "price":1000
+    }
+
+]
+export default items
